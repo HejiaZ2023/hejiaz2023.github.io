@@ -5,7 +5,7 @@ author_profile: true
 redirect_from: 
 ---
 
-This is Hejia Zhang, a 2nd-year PhD student in CSE at UCSD, California. I'm current doing AI4EDA and [MLsys](https://mlsys-ucsd.org/) related research advised by Prof. [Jishen Zhao](https://cseweb.ucsd.edu/~jzhao/).
+This is Hejia Zhang, a 2nd-year PhD student in CSE at UCSD, California. I'm current doing AI4EDA and [MLsys](https://mlsys-ucsd.org/) related research advised by Prof. [Jishen Zhao](https://jishenzhao.github.io/).
 
 My current research interests include:
 1. LLM for better Ditigal Verification and Hardware Design;
