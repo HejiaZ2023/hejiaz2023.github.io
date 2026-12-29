@@ -57,9 +57,9 @@ Other Publications
 (ICLR 2027) [ChipMATE: Multi-Agent Training via Reinforcement Learning for Enhanced RTL Generation](https://arxiv.org/abs/2605.12857)   
 (DAC 2026) [PRO-V-R1: Reasoning Enhanced Programming Agent for RTL Verification](https://arxiv.org/abs/2506.12200)   
 (COLM 2026) [FinHardBench: Can LLMs Generate Latency-Aware Hardware for Financial Computing?](https://arxiv.org/abs/2608.00909)   
-(Agent4Chip Workshop 2026)[ChipBench: A Next-Step Benchmark for Evaluating LLM Performance in AI-Aided Chip Design](https://arxiv.org/abs/2601.21448)  
-(ASPLOS 2026 Workshop, Architecture 2.0)[Multi-Agent Memory from a Computer Architecture Perspective: Visions and Challenges Ahead](https://arxiv.org/abs/2603.10062)
-(NeurIPS 2026 Workshop, RAAAI)[The Physical Cost of Context: Quality-Constrained Resource Accounting for Coding Agents](https://arxiv.org/abs/2610.34763)
+(Agent4Chip Workshop 2026) [ChipBench: A Next-Step Benchmark for Evaluating LLM Performance in AI-Aided Chip Design](https://arxiv.org/abs/2601.21448)  
+(ASPLOS 2026 Workshop, Architecture 2.0) [Multi-Agent Memory from a Computer Architecture Perspective: Visions and Challenges Ahead](https://arxiv.org/abs/2603.10062)   
+(NeurIPS 2026 Workshop, RAAAI) [The Physical Cost of Context: Quality-Constrained Resource Accounting for Coding Agents](https://arxiv.org/abs/2610.34763)
 
 
 Services: Program Committee Member & Reviewer
