@@ -37,7 +37,7 @@ Zhongming Yu\*, **Hejia Zhang\***, Yujie Zhao, Hanxian Huang, Matrix Yao, Ke Din
 
 ------
 [**SiliconGym: A Versatile Reinforcement Learning Environment for Agentic EDA**](https://arxiv.org/abs/2611.25658)  
-**Hejia Zhang\***, **Sheng Lu\***, Yitong Ma, Zhongming Yu, Zhijing Wu, Wentao Ni, Chia-Tung Ho, Jishen Zhao  
+**Hejia Zhang\***, Sheng Lu\*, Yitong Ma, Zhongming Yu, Zhijing Wu, Wentao Ni, Chia-Tung Ho, Jishen Zhao  
 *arXiv preprint, 2026*  
 \[[code](https://github.com/silicon-evol/SiliconGym)\] \[[website](https://silicon-evol.github.io/research/silicongym/)] \[[huggingface](https://huggingface.co/datasets/silicon-evol/SiliconGym-Data)\]  
 
