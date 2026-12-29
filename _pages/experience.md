@@ -7,13 +7,20 @@ redirect_from:
 
 Education
 ------
-* 09/2025 - now: Doctor of Philosophy in Computer Science, University of California, San Diego
-* 09/2024 - 09/2025: Master of Science in Computer Engineering, University of California, San Diego
+* 06/2025 - now: Doctor of Philosophy in Computer Science, University of California, San Diego
+* 09/2024 - 06/2025: Master of Science in Computer Engineering, University of California, San Diego
 * 09/2017 - 06/2021: Bachelor of Electronic Engineering, Tsinghua University
   <!--* GPA 3.79/4, Rank 27/240 in 03/2021-->
 
+HONORS & FELLOWSHIPS
+------
+[LAD Fellowship](https://iclad.ai/lad26-fellows), IEEE ICLAD (2026) — Merit-based graduate research fellowship awarded for HardwareRL: A Cross-Tool Training Harness for Self-Evolving LLM Agents in Chip Design.
+
 Work Experience
 ------
+* 06/2026 - 09/2026: AI Software Engineering Intern in [Intel](https://www.intel.com/)
+  * Investigated memory consistency and evidence propagation across delegated worker-lead architectures in long-horizon multi-agent LLM workflows.
+  * Built stage-wise trace instrumentation and controlled evaluation harnesses to pinpoint context loss across sub-agent handoffs under matched compute budgets.
 * 06/2025 - 09/2025: Research Intern in [ChipStack](https://www.chipstack.ai/)
   * Implementing LLM agents to offer on-prem end-to-end verification assistance experience
 
