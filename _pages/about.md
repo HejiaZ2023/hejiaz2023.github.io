@@ -5,7 +5,7 @@ author_profile: true
 redirect_from: 
 ---
 
-This is Hejia Zhang, a 3rd-year PhD student in CSE at UCSD, California. I'm current doing AI4EDA and LLM Agent related research advised by Prof. [Jishen Zhao](https://jishenzhao.github.io/).
+This is Hejia Zhang, a 3rd-year PhD student in CSE at UCSD, California. I'm currently doing AI4EDA and LLM Agent related research advised by Prof. [Jishen Zhao](https://jishenzhao.github.io/).
 
 My current research interests include:
 1. LLM for better Ditigal Verification and Hardware Design;
@@ -54,7 +54,7 @@ Zhongming Yu\*, **Hejia Zhang\***, Yujie Zhao, Hanxian Huang, Matrix Yao, Ke Din
 
 Other Publications
 ------
-(ICLR 2027)[ChipMATE: Multi-Agent Training via Reinforcement Learning for Enhanced RTL Generation](https://arxiv.org/abs/2605.12857)   
+(ICLR 2027) [ChipMATE: Multi-Agent Training via Reinforcement Learning for Enhanced RTL Generation](https://arxiv.org/abs/2605.12857)   
 (DAC 2026) [PRO-V-R1: Reasoning Enhanced Programming Agent for RTL Verification](https://arxiv.org/abs/2506.12200)   
 (COLM 2026) [FinHardBench: Can LLMs Generate Latency-Aware Hardware for Financial Computing?](https://arxiv.org/abs/2608.00909)   
 (Agent4Chip Workshop 2026)[ChipBench: A Next-Step Benchmark for Evaluating LLM Performance in AI-Aided Chip Design](https://arxiv.org/abs/2601.21448)  

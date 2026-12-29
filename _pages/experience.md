@@ -18,7 +18,7 @@ HONORS & FELLOWSHIPS
 
 Work Experience
 ------
-* 06/2026 - 09/2026: AI Software Engineering Intern in [Intel](https://www.intel.com/)
+* 06/2026 - 09/2026: AI Software Engineering Intern at [Intel](https://www.intel.com/)
   * Investigated memory consistency and evidence propagation across delegated worker-lead architectures in long-horizon multi-agent LLM workflows.
   * Built stage-wise trace instrumentation and controlled evaluation harnesses to pinpoint context loss across sub-agent handoffs under matched compute budgets.
 * 06/2025 - 09/2025: Research Intern in [ChipStack](https://www.chipstack.ai/)
